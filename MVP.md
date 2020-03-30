@@ -28,3 +28,7 @@
 
 ## 7: Workout Stats/Totals
 * A total of all the workout metrics appear on the homepage after a user signs in
+
+## **BONUS:** Friends
+## **BONUS:** Work Comments
+## **BONUS:** Social Feed
