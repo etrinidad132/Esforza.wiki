@@ -1,3 +1,5 @@
+# Sample State for Esforza (Strava Clone)
+
 ```javascript
 {
     entities: {
