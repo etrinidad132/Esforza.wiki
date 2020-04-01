@@ -104,7 +104,7 @@
             "Route name cannot be blank",
         ],
         workouts: [
-            "Name cant be blank"
+            "Name cannot be blank"
         ]
     },
     session: {
