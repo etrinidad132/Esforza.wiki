@@ -4,8 +4,8 @@
 ## API Endpoint
 ###  `users`
 * `GET /api/users` - Returns the user information and recent activities.
-* POST /api/users - Create a new user.
-* GET /api/users/:id - Returns a single user's information.
+* `POST /api/users` - Create a new user.
+* `GET /api/users/:id` - Returns a single user's information.
 
 ### `session`
 * `POST /api/session` - Sign in
