@@ -34,7 +34,7 @@
                 fname: "Henriette";
                 lname: "Izanagi",
                 birthday: 06301974,
-                gender: "M",
+                gender: "F",
                 location: 10032,
                 routeIds: [5, 6],
                 workoutIds: [5, 6]
