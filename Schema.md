@@ -7,7 +7,7 @@
 | `username` | string | not null, indexed, uniqueness: true |  
 | `fname` | string | not null |
 | `lname` | string | not null |
-| `birthday` | integer | not null |
+| `birthday` | string | not null |
 | `gender` | string | not null, includes (M, F, Other) |
 | `location` | integer | not null (zipcode) |
 | `session_token` | string | not null, indexed, uniqueness: true |
