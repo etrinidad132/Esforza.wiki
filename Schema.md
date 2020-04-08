@@ -31,7 +31,7 @@
 | `updated_at` | datetime | not null |
 
 * index on `:routes [:user_id, :name], unique: true`
-* `coordinates` column has been removed and a `locations` table we created in it's place
+* `coordinates` column has been removed and a `locations` table will created in it's place
 
 ## `workouts`
 | Column Name | Data Type | Details |
