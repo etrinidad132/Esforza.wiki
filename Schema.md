@@ -5,11 +5,11 @@
 | ----------- | ----------- | ------ |
 | `id` | string | not null, primary key |
 | `username` | string | not null, indexed, uniqueness: true |  
-| `fname` | string | not null |
-| `lname` | string | not null |
-| `birthday` | string | not null |
-| `gender` | string | not null, includes (M, F, Other) |
-| `location` | integer | not null (zipcode) |
+| `fname` | string |  |
+| `lname` | string |  |
+| `birthday` | string |  |
+| `gender` | string | includes (M, F, Other) |
+| `location` | integer | (zipcode) |
 | `session_token` | string | not null, indexed, uniqueness: true |
 | `password_digest` | string | not null, indexed |
 | `created_at` | datetime | not null |
