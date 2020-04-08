@@ -25,7 +25,6 @@
 | `distance` | float | not null |
 | `time` | integer | not null |
 | `elevation` | integer | not null |
-| `coordinates` | string | not null |
 | `activity_type` | string | not null, includes (ride, run) |
 | `route_type` | string | not null, includes (road, MTB, cyclocross, road, trail) |
 | `created_at` | datetime | not null |
