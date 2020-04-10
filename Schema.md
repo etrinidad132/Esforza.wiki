@@ -27,6 +27,7 @@
 | `elevation` | integer | not null |
 | `activity_type` | string | not null, includes (ride, run) |
 | `route_type` | string | not null, includes (road, MTB, cyclocross, road, trail) |
+| `thumbnail` | text | not null (url to static map image) |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
