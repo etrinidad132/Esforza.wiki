@@ -30,5 +30,5 @@
 * Create a README to highlight the app creation process
 
 ## **BONUS:** Friends
-## **BONUS:** Work Comments
+## **BONUS:** Workout Comments/Likes
 ## **BONUS:** Social Feed
